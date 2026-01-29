@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RaqtIQ - Racket Sports Reflection</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container nav">
+          <div class="logo">
+            <span class="logo-mark">RQ</span>
+            <span class="logo-text">RaqtIQ</span>
+          </div>
+          <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Why RaqtIQ</a>
+            <a href="#record">Record</a>
+            <a href="#reflection">Reflection</a>
+          </nav>
+          <a class="btn primary" href="#record">Record a match</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="container hero-content">
+            <div class="hero-text">
+              <p class="eyebrow">RaqtIQ home</p>
+              <h1>
+                Elevate every rally with data driven reflection for racket
+                sports.
+              </h1>
+              <p class="hero-subtitle">
+                RaqtIQ brings clarity to every session by tracking match volume,
+                court time, calories, and wins. Turn raw activity into simple
+                insights that help you train smarter and compete better.
+              </p>
+              <div class="hero-actions">
+                <a class="btn primary" href="#record">Record a match</a>
+                <a class="btn ghost" href="#reflection">View reflection cards</a>
+              </div>
+              <div class="hero-highlights">
+                <div class="highlight">
+                  <p class="highlight-value">4 metrics</p>
+                  <p class="highlight-label">That map your session</p>
+                </div>
+                <div class="highlight">
+                  <p class="highlight-value">Instant card</p>
+                  <p class="highlight-label">Inspired by Strava UX</p>
+                </div>
+              </div>
+            </div>
+            <div class="hero-card">
+              <div class="hero-card-header">
+                <div class="avatar">RQ</div>
+                <div>
+                  <p class="card-title">RaqtIQ Reflection</p>
+                  <p class="card-subtitle">Your match story in one glance</p>
+                </div>
+              </div>
+              <div class="hero-card-metrics">
+                <div>
+                  <p class="metric-value">3</p>
+                  <p class="metric-label">Matches</p>
+                </div>
+                <div>
+                  <p class="metric-value">95</p>
+                  <p class="metric-label">Minutes</p>
+                </div>
+                <div>
+                  <p class="metric-value">620</p>
+                  <p class="metric-label">Calories</p>
+                </div>
+                <div>
+                  <p class="metric-value">6</p>
+                  <p class="metric-label">Games won</p>
+                </div>
+              </div>
+              <p class="hero-card-note">
+                High tempo session with strong volume. Review your rally focus
+                and prep for the next match.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="features" id="features">
+          <div class="container">
+            <div class="section-header">
+              <p class="eyebrow">Why RaqtIQ</p>
+              <h2>Built to improve the racket sports experience.</h2>
+              <p>
+                Track what matters most, translate it into meaningful feedback,
+                and keep motivation high after every match.
+              </p>
+            </div>
+            <div class="feature-grid">
+              <article class="feature-card">
+                <h3>Match intelligence</h3>
+                <p>
+                  Capture match count, minutes, calories, and wins in seconds.
+                  Spend less time logging and more time on court.
+                </p>
+              </article>
+              <article class="feature-card">
+                <h3>Reflection built in</h3>
+                <p>
+                  Automatically generate a reflection card that feels familiar
+                  to Strava users, tailored to racket sports training.
+                </p>
+              </article>
+              <article class="feature-card">
+                <h3>Focus your progress</h3>
+                <p>
+                  See session trends, intensity, and efficiency so you can plan
+                  your next workout with intention.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="record" id="record">
+          <div class="container record-layout">
+            <div class="record-panel">
+              <p class="eyebrow">Record a match</p>
+              <h2>Log your session and generate a reflection card.</h2>
+              <p>
+                Input your key metrics to instantly build a shareable reflection
+                card. RaqtIQ transforms your activity into clear, actionable
+                insights.
+              </p>
+              <div class="record-tips">
+                <div class="tip">
+                  <span class="tip-title">Quick tip</span>
+                  <p>Track each match right after play for best accuracy.</p>
+                </div>
+                <div class="tip">
+                  <span class="tip-title">Coach mode</span>
+                  <p>Review average minutes and wins per match every week.</p>
+                </div>
+              </div>
+            </div>
+            <form class="record-form" data-form>
+              <div class="field">
+                <label for="matches">Matches played</label>
+                <input
+                  type="number"
+                  id="matches"
+                  name="matches"
+                  min="1"
+                  placeholder="3"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="minutes">Minutes played</label>
+                <input
+                  type="number"
+                  id="minutes"
+                  name="minutes"
+                  min="1"
+                  placeholder="90"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="calories">Calories burned</label>
+                <input
+                  type="number"
+                  id="calories"
+                  name="calories"
+                  min="0"
+                  placeholder="550"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="wins">Games won</label>
+                <input
+                  type="number"
+                  id="wins"
+                  name="wins"
+                  min="0"
+                  placeholder="5"
+                  required
+                />
+              </div>
+              <div class="form-actions">
+                <button class="btn primary" type="submit">Create card</button>
+                <button class="btn ghost" type="reset">Reset</button>
+              </div>
+              <p class="form-message" data-message>
+                Your reflection card will appear below.
+              </p>
+            </form>
+          </div>
+        </section>
+
+        <section class="reflection" id="reflection">
+          <div class="container">
+            <div class="section-header">
+              <p class="eyebrow">Reflection feed</p>
+              <h2>Strava inspired cards for racket sports.</h2>
+              <p>
+                Each card highlights the key metrics you logged, along with
+                performance insights to guide your next match.
+              </p>
+            </div>
+
+            <div class="summary-panel">
+              <div>
+                <h3>RaqtIQ progress snapshot</h3>
+                <p class="summary-note" data-summary-note>
+                  Log your first session to unlock insights.
+                </p>
+              </div>
+              <div class="summary-grid">
+                <div class="summary-item">
+                  <p class="summary-value" data-summary-matches>0</p>
+                  <p class="summary-label">Matches logged</p>
+                </div>
+                <div class="summary-item">
+                  <p class="summary-value" data-summary-minutes>0</p>
+                  <p class="summary-label">Minutes tracked</p>
+                </div>
+                <div class="summary-item">
+                  <p class="summary-value" data-summary-calories>0</p>
+                  <p class="summary-label">Calories burned</p>
+                </div>
+                <div class="summary-item">
+                  <p class="summary-value" data-summary-wins>0</p>
+                  <p class="summary-label">Games won</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="reflection-feed" data-feed>
+              <div class="reflection-empty" data-empty>
+                <p>No reflections yet.</p>
+                <p>Record a match to see your first RaqtIQ card.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-content">
+          <div>
+            <h3>RaqtIQ</h3>
+            <p>Smart reflection for every racket sport session.</p>
+          </div>
+          <div class="footer-links">
+            <a href="#record">Record</a>
+            <a href="#features">Features</a>
+            <a href="#reflection">Reflection</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
